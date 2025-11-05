@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=00E6FF&height=120&section=header&text=Welcome!&fontAlign=50&fontColor=0d1117&fontSize=30" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=00E6FF&height=120&section=header&text=Welcome!&fontAlign=50&fontColor=FFFFFF&fontSize=30" />
 </p>
 
 <h1 align="center">
@@ -134,5 +134,5 @@ I value **clarity, performance, and maintainability** in every project — aimin
 > “Simplicity is the soul of efficiency.” — Austin Freeman  
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=00E6FF&height=120&section=footer&text=Thanks+for+visiting!&fontAlign=50&fontColor=0d1117&fontSize=30" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=00E6FF&height=120&section=footer&text=Thanks+for+visiting!&fontAlign=50&fontColor=FFFFFF&fontSize=30" />
 </p>
